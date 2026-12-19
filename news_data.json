@@ -1,6 +1,6 @@
 {
   "date": "2026年12月19日",
-  "update_time": "2026-12-19 16:16",
+  "update_time": "2026-12-19 22:39",
   "ai_concept": {
     "term": "RLHF (Reinforcement Learning from Human Feedback)",
     "chinese_name": "基于人类反馈的强化学习",
@@ -97,7 +97,7 @@
   ],
   "leaderboard": {
     "benchmark_source": "Arena.ai (Chatbot Arena) & Artificial Analysis",
-    "sync_time": "2026-12-19 16:16",
+    "sync_time": "2026-12-19 22:39",
     "metrics_description": "2026年9月最新真实大模型综合智力指数与竞技场综合评测（涵盖 GPT-6 Astra、Claude Opus 5.5 等新一代旗舰）",
     "models": [
       {
@@ -503,6 +503,18 @@
       "is_featured": false
     },
     {
+      "title": "Epic 喜加一：《1000xRESIST》游戏免费领取",
+      "link": "https://www.ithome.com/1/044/633.htm",
+      "summary": "IT之家 12 月 20 日消息，Epic 今日送出的游戏是《1000xRESIST》，限免截至 12 月 21 日 0:00。领取链接：《1000xRESIST》IT之家附《1000xRESIST》游戏简介：《1000xRESIST》是一款扣人心弦的科幻冒险游戏。故事发生的年代不详；一场由外星入侵引发的疫病，将人类困在了地下。你名为“观察者”（Watcher），始终尽职尽责地侍奉着“全母”（ALLMOTHER）—— 直到某一天，你发现了一个足以颠覆一切的惊人秘密。",
+      "source": "IT之家",
+      "category": "tech",
+      "category_name": "重大科技",
+      "model_tag": null,
+      "pub_time": "Sat, 19 Dec 2026 16:05:13 GMT",
+      "id": 23,
+      "is_featured": false
+    },
+    {
       "title": "OpenAI GPT-6.3 Astra 学会汽修了，听声就能修",
       "link": "https://www.ithome.com/1/044/632.htm",
       "summary": "12 月 19 日消息，万万没想到，程序员还没来得及转行学汽修，AI 已经先学会了。爽玩 GPT-6.3 Astra 的过程中，有海外网友把一段汽车异响录音扔给了它。仅凭汽车发出的异响，GPT-6.3 Astra 就判断出故障源于外侧等速万向节磨损。完事儿 GPT-6.3 Astra 还手搓了一个交互式 3D 模型，把零件怎么坏的、为什么会发出这种声音，都给演示了一遍。这位网友一共拿 6 个汽车故障案例考了考 Astra，结果 5 个一次答对，唯一没答对的那个，正确答案也出现在了第二候选项里。笑死，硅谷的 AI 人...",
@@ -511,7 +523,7 @@
       "category_name": "重大科技",
       "model_tag": null,
       "pub_time": "Sat, 19 Dec 2026 15:40:38 GMT",
-      "id": 23,
+      "id": 24,
       "is_featured": false
     },
     {
@@ -523,7 +535,7 @@
       "category_name": "重大科技",
       "model_tag": null,
       "pub_time": "Sat, 19 Dec 2026 15:33:38 GMT",
-      "id": 24,
+      "id": 25,
       "is_featured": false
     },
     {
@@ -535,7 +547,7 @@
       "category_name": "重大科技",
       "model_tag": null,
       "pub_time": "Sat, 19 Dec 2026 15:31:54 GMT",
-      "id": 25,
+      "id": 26,
       "is_featured": false
     },
     {
@@ -547,7 +559,7 @@
       "category_name": "重大科技",
       "model_tag": null,
       "pub_time": "Sat, 19 Dec 2026 15:19:39 GMT",
-      "id": 26,
+      "id": 27,
       "is_featured": false
     },
     {
@@ -559,7 +571,7 @@
       "category_name": "重大科技",
       "model_tag": null,
       "pub_time": "Sat, 19 Dec 2026 15:19:12 GMT",
-      "id": 27,
+      "id": 28,
       "is_featured": false
     },
     {
@@ -571,7 +583,7 @@
       "category_name": "重大科技",
       "model_tag": null,
       "pub_time": "Sat, 19 Dec 2026 15:10:11 GMT",
-      "id": 28,
+      "id": 29,
       "is_featured": false
     },
     {
@@ -583,7 +595,7 @@
       "category_name": "重大科技",
       "model_tag": null,
       "pub_time": "Sat, 19 Dec 2026 15:01:08 GMT",
-      "id": 29,
+      "id": 30,
       "is_featured": false
     },
     {
@@ -595,7 +607,7 @@
       "category_name": "重大科技",
       "model_tag": null,
       "pub_time": "Sat, 19 Dec 2026 14:59:07 GMT",
-      "id": 30,
+      "id": 31,
       "is_featured": false
     },
     {
@@ -607,7 +619,7 @@
       "category_name": "新AI模型",
       "model_tag": "开源 (Open Source)",
       "pub_time": "Sat, 19 Dec 2026 14:50:23 GMT",
-      "id": 31,
+      "id": 32,
       "is_featured": false
     },
     {
@@ -619,7 +631,7 @@
       "category_name": "重大科技",
       "model_tag": null,
       "pub_time": "Sat, 19 Dec 2026 14:39:27 GMT",
-      "id": 32,
+      "id": 33,
       "is_featured": false
     },
     {
@@ -631,18 +643,6 @@
       "category_name": "重大科技",
       "model_tag": null,
       "pub_time": "Sat, 19 Dec 2026 14:37:05 GMT",
-      "id": 33,
-      "is_featured": false
-    },
-    {
-      "title": "华为鸿蒙 HarmonyOS 再度颁奖，IT之家大魔导上台",
-      "link": "https://www.ithome.com/1/044/613.htm",
-      "summary": "IT之家 12 月 19 日消息，华为鸿蒙 Meet WITH HarmonyOS 圈层开发者年度论坛于今日（12 月 19 日）在湖北武汉举行，IT之家荣获 2026 年度「最佳体验打磨奖」！IT之家 App 开发者王志（大魔导）登上领奖台，看看这帅气的面庞，用心做好产品的都是大帅哥。[可爱滑稽]本次获奖，是华为鸿蒙对IT之家在鸿蒙应用体验优化、细节打磨及产品品质提升等方面付出的充分肯定。早在 2021 年的华为鸿蒙 2.0 时代，IT之家就率先踏入了鸿蒙开发者行列。大魔导于 2021 年 6 月 1 日创建了 ...",
-      "source": "IT之家",
-      "category": "tech",
-      "category_name": "重大科技",
-      "model_tag": null,
-      "pub_time": "Sat, 19 Dec 2026 14:35:44 GMT",
       "id": 34,
       "is_featured": false
     },
