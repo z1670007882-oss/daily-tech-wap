@@ -1,6 +1,6 @@
 {
   "date": "2026年12月20日",
-  "update_time": "2026-12-20 16:32",
+  "update_time": "2026-12-20 22:57",
   "ai_concept": {
     "term": "MLA (Multi-Head Latent Attention)",
     "chinese_name": "多头潜在注意力机制",
@@ -97,7 +97,7 @@
   ],
   "leaderboard": {
     "benchmark_source": "Arena.ai (Chatbot Arena) & Artificial Analysis",
-    "sync_time": "2026-12-20 16:32",
+    "sync_time": "2026-12-20 22:57",
     "metrics_description": "2026年9月最新真实大模型综合智力指数与竞技场综合评测（涵盖 GPT-6 Astra、Claude Opus 5.5 等新一代旗舰）",
     "models": [
       {
@@ -503,6 +503,42 @@
       "is_featured": false
     },
     {
+      "title": "网易《无限大》App Store 预上架页面曝光：提供高级通行证、月度特权等内购选项",
+      "link": "https://www.ithome.com/1/044/843.htm",
+      "summary": "IT之家 12 月 21 日消息，综合外媒 Push Square 报道，网易《无限大》现已更新 App Store 预上架页面，展示了游戏中部分内购项目的价格。其中，虚拟货币 Cosmix（金约币）分为 60、300、980、1980、3280 和 6480 单位六档，售价依次为 0.95、4.59、14.99、30.49、50.90 和 99.99 美元（IT之家注：现汇率约合 671.3 元人民币）。月度特权标价 4.59 美元（现汇率约合 30.8 元人民币），高级通行证和极限通行证分别标价 9.99 美元...",
+      "source": "IT之家",
+      "category": "tech",
+      "category_name": "重大科技",
+      "model_tag": null,
+      "pub_time": "Sun, 20 Dec 2026 22:46:28 GMT",
+      "id": 23,
+      "is_featured": false
+    },
+    {
+      "title": "日本全家便利店打印服务遭黑客非法访问，36 万余条信息泄露",
+      "link": "https://www.ithome.com/1/044/842.htm",
+      "summary": "IT之家 12 月 21 日消息，日本全家便利店（FamilyMart）披露，旗下文件打印服务「FamilyMart Network Print」的手机应用相关服务器遭到非法访问，用户通过手机应用上传的部分打印信息可能已经泄露。据 FamilyMart 披露，12 月 16 日凌晨 5 时左右，相关服务器检测到异常访问行为，并于当天 10 时 25 分实施访问限制，同时修复系统。12 月 17 日上午 11 时左右，运营方进一步发现有证据表明攻击者可能通过非法访问获取了相关信息，因此紧急暂停了手机应用服务。此次可能...",
+      "source": "IT之家",
+      "category": "tech",
+      "category_name": "重大科技",
+      "model_tag": null,
+      "pub_time": "Sun, 20 Dec 2026 22:41:42 GMT",
+      "id": 24,
+      "is_featured": false
+    },
+    {
+      "title": "Epic 喜加一：《Graveyard Keeper》游戏免费领取",
+      "link": "https://www.ithome.com/1/044/841.htm",
+      "summary": "IT之家 12 月 21 日消息，Epic 今日送出的游戏是《Graveyard Keeper》，限免截至 12 月 22 日 0:00。领取链接：《Graveyard Keeper》建造并经营一座中世纪墓园，直面道德困境，做出值得商榷的决定。欢迎来到《Graveyard Keeper》，一款堪称年度最不尊重史实的中世纪墓园模拟游戏。IT之家附《Graveyard Keeper》游戏简介：《Graveyard Keeper》是有史以来最不正经的中世纪墓地经营模拟游戏。建造和经营自己的墓地，并扩张到其他风险项目，同时...",
+      "source": "IT之家",
+      "category": "tech",
+      "category_name": "重大科技",
+      "model_tag": null,
+      "pub_time": "Sun, 20 Dec 2026 16:05:09 GMT",
+      "id": 25,
+      "is_featured": false
+    },
+    {
       "title": "独立游戏《酒鬼女神的酒诡》销量突破 300 万，开发者称没有发布付费 DLC 的计划",
       "link": "https://www.ithome.com/1/044/840.htm",
       "summary": "IT之家 12 月 20 日消息，由 Alliance Arts 与 WHO YOU 共同开发的独立游戏《酒鬼女神的酒诡》全球累计销量已突破 300 万份。IT之家注意到，本作开发者 WHO YOU 曾在销量突破 200 万份时表示，这款游戏的故事已经是完整的，他没有发布付费 DLC 的计划。不过免费更新一些额外的内容，或许不会违反他的理念。作为参考，《酒鬼女神的酒诡》推出于 12 月 8 日，Steam 国区售价 15 元。本作融合了俄罗斯轮盘赌、卡牌策略及轻度 Roguelike 元素。玩家需要与一位爱自己爱到...",
@@ -511,7 +547,7 @@
       "category_name": "重大科技",
       "model_tag": null,
       "pub_time": "Sun, 20 Dec 2026 15:23:06 GMT",
-      "id": 23,
+      "id": 26,
       "is_featured": false
     },
     {
@@ -523,7 +559,7 @@
       "category_name": "重大科技",
       "model_tag": null,
       "pub_time": "Sun, 20 Dec 2026 15:08:36 GMT",
-      "id": 24,
+      "id": 27,
       "is_featured": false
     },
     {
@@ -535,7 +571,7 @@
       "category_name": "重大科技",
       "model_tag": null,
       "pub_time": "Sun, 20 Dec 2026 15:02:51 GMT",
-      "id": 25,
+      "id": 28,
       "is_featured": false
     },
     {
@@ -547,7 +583,7 @@
       "category_name": "重大科技",
       "model_tag": null,
       "pub_time": "Sun, 20 Dec 2026 14:57:34 GMT",
-      "id": 26,
+      "id": 29,
       "is_featured": false
     },
     {
@@ -559,7 +595,7 @@
       "category_name": "重大科技",
       "model_tag": null,
       "pub_time": "Sun, 20 Dec 2026 14:45:04 GMT",
-      "id": 27,
+      "id": 30,
       "is_featured": false
     },
     {
@@ -571,7 +607,7 @@
       "category_name": "重大科技",
       "model_tag": null,
       "pub_time": "Sun, 20 Dec 2026 14:24:29 GMT",
-      "id": 28,
+      "id": 31,
       "is_featured": false
     },
     {
@@ -583,7 +619,7 @@
       "category_name": "重大科技",
       "model_tag": null,
       "pub_time": "Sun, 20 Dec 2026 14:23:39 GMT",
-      "id": 29,
+      "id": 32,
       "is_featured": false
     },
     {
@@ -595,7 +631,7 @@
       "category_name": "重大科技",
       "model_tag": null,
       "pub_time": "Sun, 20 Dec 2026 14:08:09 GMT",
-      "id": 30,
+      "id": 33,
       "is_featured": false
     },
     {
@@ -607,42 +643,6 @@
       "category_name": "重大科技",
       "model_tag": null,
       "pub_time": "Sun, 20 Dec 2026 13:59:10 GMT",
-      "id": 31,
-      "is_featured": false
-    },
-    {
-      "title": "神舟二十四乘组在轨满月，朱杨柱突破 200 天将挑战一年期驻留",
-      "link": "https://www.ithome.com/1/044/831.htm",
-      "summary": "IT之家 12 月 20 日消息，中国载人航天工程办公室今日发布新一期视频。神舟二十四乘组在轨工作生活已近四周，工作进展顺利，其中航天员朱杨柱在轨时长已超 200 天。在空间生命科学与人体研究领域，多项实验同步推进。中巴合作开展的“构建绿色微型工厂以支持太空生命可持续性”实验持续进行。他们按计划对蓝藻培养样本进行拍照记录、观察和摇晃，并完成样品采集、存储。围绕空间飞行对航天员感知与运动控制等方面的影响，乘组开展了在轨触觉感知、力量控制测试和视觉运动加工等相关实验，分别研究航天员触觉感受能力、精细动作控制的变化规律，...",
-      "source": "IT之家",
-      "category": "tech",
-      "category_name": "重大科技",
-      "model_tag": null,
-      "pub_time": "Sun, 20 Dec 2026 13:50:43 GMT",
-      "id": 32,
-      "is_featured": false
-    },
-    {
-      "title": "CDPR 称《巫师 4》将为未来的《巫师》系列三部曲埋下伏笔",
-      "link": "https://www.ithome.com/1/044/830.htm",
-      "summary": "IT之家 12 月 20 日消息，据游戏媒体 Insider Gaming 昨天报道，CD Projekt RED 开发者 Philipp Weber 近期表示，《巫师 4》将在剧情中为将来推出的新三部曲，埋下一些不易察觉的伏笔。这名开发者表示，CDPR 希望进行长远规划，让后续作品能够以更快的速度推出，避免再次出现《巫师 3》和《巫师 4》之间长达 13 年的发售间隔。这要求他们在《巫师 4》中为后续作品埋下伏笔，玩家现在可能还意识不到这些细节的重要性，但它们未来可能会变得非常重要。IT之家从原报道获悉，CDPR...",
-      "source": "IT之家",
-      "category": "tech",
-      "category_name": "重大科技",
-      "model_tag": null,
-      "pub_time": "Sun, 20 Dec 2026 13:38:21 GMT",
-      "id": 33,
-      "is_featured": false
-    },
-    {
-      "title": "蔚来李斌：芯片涨了好几倍，还得感谢人家愿意供货",
-      "link": "https://www.ithome.com/1/044/829.htm",
-      "summary": "IT之家 12 月 20 日消息，据第一财经报道，在 2026 NIO DAY 后的媒体沟通会上，蔚来创始人、董事长、CEO 李斌表示，芯片（价格）涨了好几倍，我们还得感谢人家愿意供货。李斌表示，汽车供应链近几年实现了较大增长，但内部呈现明显分化。他谈到，电池、芯片等与智能电动汽车发展趋势相关的“强势供应链”信息化程度较高，盈利表现突出；其中电池厂赚钱不少，芯片价格数倍上涨，车企还需感谢供应商供货。与此同时，部分相对传统的供应链企业承压更明显，尤其是原本更多依赖燃油车市场、转型较慢的供应商。李斌认为，供应链与汽车行...",
-      "source": "IT之家",
-      "category": "tech",
-      "category_name": "重大科技",
-      "model_tag": null,
-      "pub_time": "Sun, 20 Dec 2026 13:34:28 GMT",
       "id": 34,
       "is_featured": false
     },
