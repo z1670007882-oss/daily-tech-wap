@@ -1,6 +1,6 @@
 {
   "date": "2026年12月25日",
-  "update_time": "2026-12-25 18:05",
+  "update_time": "2026-12-25 23:37",
   "ai_concept": {
     "term": "RLHF (Reinforcement Learning from Human Feedback)",
     "chinese_name": "基于人类反馈的强化学习",
@@ -97,7 +97,7 @@
   ],
   "leaderboard": {
     "benchmark_source": "Arena.ai (Chatbot Arena) & Artificial Analysis",
-    "sync_time": "2026-12-25 18:05",
+    "sync_time": "2026-12-25 23:37",
     "metrics_description": "2026年9月最新真实大模型综合智力指数与竞技场综合评测（涵盖 GPT-6 Astra、Claude Opus 5.5 等新一代旗舰）",
     "models": [
       {
@@ -503,6 +503,66 @@
       "is_featured": false
     },
     {
+      "title": "粉丝联合游戏原开发者，为 1999 年的《乐高赛车》复刻项目新增 4 条全新赛道",
+      "link": "https://www.ithome.com/1/047/768.htm",
+      "summary": "IT之家 12 月 26 日消息，第三方开发者 Navigator Sharp 联合原游戏制作者，为《乐高赛车（Lego Racers）》开发了一款重制版作品《Step On It》，并为其带来了 4 条全新赛道。公开信息显示，原版《Lego Racers》于 1999 年推出，《Lego Racers》由曾开发《Hunter: The Reckoning》的 High Voltage Software 打造，将玩家带入充满塑料积木质感与奇幻色彩的乐高世界。游戏中的 13 条赛道和竞争对手均取材于乐高经典主题，虽然...",
+      "source": "IT之家",
+      "category": "tech",
+      "category_name": "重大科技",
+      "model_tag": null,
+      "pub_time": "Fri, 25 Dec 2026 23:07:43 GMT",
+      "id": 23,
+      "is_featured": false
+    },
+    {
+      "title": "马斯克：22 万张 GB300 齐上阵，约 20 天训完 3.6T 循环 Grok AI 模型",
+      "link": "https://www.ithome.com/1/047/767.htm",
+      "summary": "IT之家 12 月 26 日消息，全球首富埃隆 · 马斯克（Elon Musk）今天（12 月 26 日）在 X 平台发布推文，表示 SpaceX 如今只需约 20 天，就能在 22 万块 GB300 上训练出 3.6T 参数的循环模型。IT之家昨日报道，马斯克宣布调整 Grok 4.8 模型发布计划，采用拥有 1.8 万亿参数的循环模型（Looped Model），取代原定的 1.7 万亿参数非循环模型。此外马斯克还表示已开始训练 3.6T 循环模型，并拥有独特的训练数据，预估会在 20 天内完成。围绕着 3.6...",
+      "source": "IT之家",
+      "category": "models",
+      "category_name": "新AI模型",
+      "model_tag": "开源/开放权重",
+      "pub_time": "Fri, 25 Dec 2026 22:59:49 GMT",
+      "id": 24,
+      "is_featured": false
+    },
+    {
+      "title": "Take-Two 注册 SixM 商标，有望暗示《GTA 6 Online》功能朝向 RP 角色扮演化发展",
+      "link": "https://www.ithome.com/1/047/766.htm",
+      "summary": "IT之家 12 月 26 日消息，据消息源 Tex2 透露，Take-Two 现已在英美注册“SixM”商标，其中英国方面的商标申请于当地时间 12 月 21 日提交，美国方面的文件则于 12 月 23 日出现。目前，业界基于非官方《GTA 6》PC 移植版本已经打造多个名为 SixM 的角色扮演模组，该公司可能希望获得 SixM 名称的相关权利，之后借助商标权等法律手段，配合 DMCA《数字千年版权法》，进一步阻止这些多人游戏项目。当然，Take-Two 申请文件中对相关服务的描述，也可能透露下一代《GTA 6 ...",
+      "source": "IT之家",
+      "category": "tech",
+      "category_name": "重大科技",
+      "model_tag": null,
+      "pub_time": "Fri, 25 Dec 2026 22:55:47 GMT",
+      "id": 25,
+      "is_featured": false
+    },
+    {
+      "title": "三星 Galaxy Fit4 健康手环渲染图再曝：1.7 英寸屏幕、237mAh 电池",
+      "link": "https://www.ithome.com/1/047/765.htm",
+      "summary": "IT之家 12 月 26 日消息，消息源 Mohammed Khatri 于 12 月 24 日在 X 平台发布推文，分享了一组渲染图，从多个角度展示了三星 Galaxy Fit4 健身手环。此前曝光的图片已显示，Galaxy Fit 4 将提供黑色、绿色和白色三种配色，但画面仅限于正面，此次新图补充了更多视角。规格方面，IT之家此前报道，阿塞拜疆零售商已上线该产品页面，Galaxy Fit 4 配备 1.7 英寸 AMOLED 显示屏，机身尺寸为 43.5×28.4×9.9 毫米，重量 17.4 克。内存为 32...",
+      "source": "IT之家",
+      "category": "tech",
+      "category_name": "重大科技",
+      "model_tag": null,
+      "pub_time": "Fri, 25 Dec 2026 22:46:04 GMT",
+      "id": 26,
+      "is_featured": false
+    },
+    {
+      "title": "Electrify America 明年将在美国纽约开设室内旗舰充电站，并推出 800kW 新一代充电桩",
+      "link": "https://www.ithome.com/1/047/764.htm",
+      "summary": "IT之家 12 月 26 日消息，电动汽车充电网络运营商 Electrify America 宣布将于明年在纽约布鲁克林启用公司旗下首个位于美国东海岸的旗舰充电站。同时公司还计划于明年启动试点项目，推出新一代充电桩，最高充电功率可达 800 kW。根据公司发布的公告，后续其新建的充电站将同时支持现有的联合充电系统（CCS）和新一代北美充电标准（NACS）。公司计划每年新增约 700 个充电桩和 140 座充电站，同时还将持续扩建现有充电站，以减少用户排队等待时间。此外，Electrify America 还透露将在...",
+      "source": "IT之家",
+      "category": "tech",
+      "category_name": "重大科技",
+      "model_tag": null,
+      "pub_time": "Fri, 25 Dec 2026 22:43:03 GMT",
+      "id": 27,
+      "is_featured": false
+    },
+    {
       "title": "Epic 喜加一：249 元大作《死亡循环》游戏免费领取",
       "link": "https://www.ithome.com/1/047/763.htm",
       "summary": "IT之家 12 月 26 日消息，Epic 今日送出的游戏是《死亡循环》，一旦领取永久入库，限时 24 小时。下一款免费游戏将于 12 月 27 日公布。领取链接：《DEATHLOOP》IT之家附《死亡循环》游戏简介：对于柯尔特来说，唯有赶在时间重置之前刺杀八名关键目标，从而结束时间循环，他才有机会逃脱。从每次循环中汲取教训：不断尝试新路径、发掘信息并寻找新的武器和能力。不惜一切代价打破循环。如果你一开始没能成功…… 那就，再死一次。每一次新循环都是改写过去的良机。从每次过往经历中汲取知识并灵活改变你的玩法，决定究...",
@@ -511,7 +571,7 @@
       "category_name": "重大科技",
       "model_tag": null,
       "pub_time": "Fri, 25 Dec 2026 16:05:15 GMT",
-      "id": 23,
+      "id": 28,
       "is_featured": false
     },
     {
@@ -523,7 +583,7 @@
       "category_name": "重大科技",
       "model_tag": null,
       "pub_time": "Fri, 25 Dec 2026 15:25:32 GMT",
-      "id": 24,
+      "id": 29,
       "is_featured": false
     },
     {
@@ -535,7 +595,7 @@
       "category_name": "重大科技",
       "model_tag": null,
       "pub_time": "Fri, 25 Dec 2026 15:19:46 GMT",
-      "id": 25,
+      "id": 30,
       "is_featured": false
     },
     {
@@ -547,7 +607,7 @@
       "category_name": "重大科技",
       "model_tag": null,
       "pub_time": "Fri, 25 Dec 2026 15:10:10 GMT",
-      "id": 26,
+      "id": 31,
       "is_featured": false
     },
     {
@@ -559,7 +619,7 @@
       "category_name": "重大科技",
       "model_tag": null,
       "pub_time": "Fri, 25 Dec 2026 15:08:39 GMT",
-      "id": 27,
+      "id": 32,
       "is_featured": false
     },
     {
@@ -571,7 +631,7 @@
       "category_name": "重大科技",
       "model_tag": null,
       "pub_time": "Fri, 25 Dec 2026 09:30:38 GMT",
-      "id": 28,
+      "id": 33,
       "is_featured": false
     },
     {
@@ -583,66 +643,6 @@
       "category_name": "重大科技",
       "model_tag": null,
       "pub_time": "Fri, 25 Dec 2026 14:54:43 GMT",
-      "id": 29,
-      "is_featured": false
-    },
-    {
-      "title": "乘联分会崔东树：1-11 月中国汽车出口 1092 万辆增 49%，全年预计超 1200 万辆",
-      "link": "https://www.ithome.com/1/047/754.htm",
-      "summary": "IT之家 12 月 25 日消息，乘联分会秘书长崔东树发文表示：2026 年 1-11 月中国汽车实现出口 1092 万辆，同比 2025 年同期增速 49%，11 月中国汽车实现出口 119 万辆，同比增 46%，环比增 7%，总体走势总体较强，全年预计超 1200 万辆。文章称，今年的主要动力仍是高油价和中国产品竞争力提升及全球南方国家市场的持续增长。今年全年海关各类车型增速分化，乘用车出口增速逐步回升到 52%，客车出口增长 28%，货车出口增长 34%，货车的增速慢于乘用车，相对于国内的燃油货车平稳走势，近...",
-      "source": "IT之家",
-      "category": "tech",
-      "category_name": "重大科技",
-      "model_tag": null,
-      "pub_time": "Fri, 25 Dec 2026 14:51:27 GMT",
-      "id": 30,
-      "is_featured": false
-    },
-    {
-      "title": "Perplexity 向付费用户赠送约 1000 美元编程智能体额度，2027 年 1 月 2 日到期",
-      "link": "https://www.ithome.com/1/047/753.htm",
-      "summary": "IT之家 12 月 25 日消息，Perplexity 面向付费用户推出假期限时赠送活动，为其编程智能体提供 10 万点额外额度，价值约 1,000 美元（IT之家注：现汇率约合 6,689 元人民币）。这部分额度独立于用户常规套餐额度之外，不会占用原有套餐权益，并将于 2027 年 1 月 2 日到期。Perplexity CEO 拉温德 · 斯里尼瓦斯（Aravind Srinivas）昨日在 X 上宣布了这项活动。最初公布的适用范围为使用 Perplexity Mac 应用和命令行界面（CLI）的付费用户，随...",
-      "source": "IT之家",
-      "category": "tech",
-      "category_name": "重大科技",
-      "model_tag": null,
-      "pub_time": "Fri, 25 Dec 2026 14:46:30 GMT",
-      "id": 31,
-      "is_featured": false
-    },
-    {
-      "title": "任天堂《宝可梦：风/波》早期实机视频泄露：皮卡丘出现疑似“魔人化”形态",
-      "link": "https://www.ithome.com/1/047/752.htm",
-      "summary": "IT之家 12 月 25 日消息，Centro Leaks 今日发文，放出了多个疑似来自《宝可梦：风 / 波》早期开发版本的实机视频。前两段视频分别展示了宝可梦疑似使用全新战斗机制“魔人化 / 魔神化”（Majinization）后的形态变化，以及喷火龙与多只皮卡丘交战的画面。从目前曝光的内容来看，本作似乎仍保留了回合制战斗系统和即时指挥玩法。IT之家注：Centro Leaks 仅为宝可梦爆料汇总账号，并非原爆料出处。他表示，两段视频疑似来自约三年前的早期开发版本，具体出处和真实性暂无法确认。其中一段视频展示了疑...",
-      "source": "IT之家",
-      "category": "tech",
-      "category_name": "重大科技",
-      "model_tag": null,
-      "pub_time": "Fri, 25 Dec 2026 14:34:22 GMT",
-      "id": 32,
-      "is_featured": false
-    },
-    {
-      "title": "蔚来乐道 L70 新谍照曝光，有望采用全新设计语言",
-      "link": "https://www.ithome.com/1/047/750.htm",
-      "summary": "IT之家 12 月 25 日消息，博主 @SugarDesign 今日分享了两张蔚来乐道 L70 新谍照，有望采用全新设计语言。IT之家注意到，这款新车依旧为 SUV 序列，车顶配备激光雷达，预计将支持高阶辅助驾驶。目前蔚来旗下乐道品牌已经推出 L60、L80、L90 等车型，乐道 L70 将填补车型空白，为消费者带来更多选择。作为参考，目前在售的新乐道 L60 于今年 6 月上市，该车提供 Pro、Max+、Ultra+ 三款配置，整车购买方案 19.28 万-22.28 万元，租电方案 13.58 万-16.5...",
-      "source": "IT之家",
-      "category": "tech",
-      "category_name": "重大科技",
-      "model_tag": null,
-      "pub_time": "Fri, 25 Dec 2026 14:21:51 GMT",
-      "id": 33,
-      "is_featured": false
-    },
-    {
-      "title": "Rust 1.101.0 发布：支持按函数配置优化策略，Cargo 新增路径清理功能",
-      "link": "https://www.ithome.com/1/047/749.htm",
-      "summary": "IT之家 12 月 25 日消息，Rust 基金会于当地时间 12 月 24 日发布了 Rust 1.101.0 稳定版，为这款编程语言带来函数级可配置优化功能，并对 Cargo 的默认编译配置、路径清理和 Git 依赖拉取方式等作出更新。本次更新最受关注的变化是稳定了 #[optimize] 属性，允许开发者针对单个函数指定不同的编译优化策略，而不必统一采用整个程序的优化配置。该属性目前支持三种形式：#[optimize(size)] 优先减少代码体积，#[optimize(speed)] 优先提升运行速度，#[...",
-      "source": "IT之家",
-      "category": "tech",
-      "category_name": "重大科技",
-      "model_tag": null,
-      "pub_time": "Fri, 25 Dec 2026 14:19:35 GMT",
       "id": 34,
       "is_featured": false
     },
