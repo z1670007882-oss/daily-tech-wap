@@ -1,6 +1,6 @@
 {
   "date": "2026年12月26日",
-  "update_time": "2026-12-26 17:08",
+  "update_time": "2026-12-26 23:14",
   "ai_concept": {
     "term": "MLA (Multi-Head Latent Attention)",
     "chinese_name": "多头潜在注意力机制",
@@ -97,7 +97,7 @@
   ],
   "leaderboard": {
     "benchmark_source": "Arena.ai (Chatbot Arena) & Artificial Analysis",
-    "sync_time": "2026-12-26 17:08",
+    "sync_time": "2026-12-26 23:14",
     "metrics_description": "2026年9月最新真实大模型综合智力指数与竞技场综合评测（涵盖 GPT-6 Astra、Claude Opus 5.5 等新一代旗舰）",
     "models": [
       {
@@ -503,6 +503,42 @@
       "is_featured": false
     },
     {
+      "title": "Deepseek Harness 0.4.0 首个 rc 版本发布：新增会话全文搜索、辅助模型配置等功能",
+      "link": "https://www.ithome.com/1/047/995.htm",
+      "summary": "IT之家 12 月 27 日消息，深度求索现已在 GitHub 发布 Deepseek Harness 0.4.0 的首个 rc 版本 rc.1，本次更新修复了大量问题，并带来一系列新功能。IT之家附本次更新详情如下：新增功能新增会话全文搜索：侧边栏可搜索会话标题、正文、思考和工具调用内容，并接入模型搜索工具。新增辅助模型配置，可在标题、翻译、时间线和自动审查功能中按任务选择模型，迁移方式见升级指南。工作区支持配置多个本地目录。体验优化改善长会话界面在加载、滚动、输入、输出、切换时的流畅度。改善停止后的排队消息体验...",
+      "source": "IT之家",
+      "category": "models",
+      "category_name": "新AI模型",
+      "model_tag": "开源 (Open Source)",
+      "pub_time": "Sat, 26 Dec 2026 23:00:28 GMT",
+      "id": 23,
+      "is_featured": false
+    },
+    {
+      "title": "直面中国汽车产业竞争压力：梅赛德斯-奔驰 CEO 康林松坦言将强化区域化经营，同步加码美国市场投资",
+      "link": "https://www.ithome.com/1/047/994.htm",
+      "summary": "IT之家 12 月 27 日消息，梅赛德斯-奔驰 CEO 康林松（Ola Källenius）近日接受德国媒体《世界报》（Welt）采访时表示，面对中国汽车产业带来的竞争压力，以及美国贸易政策频繁变化带来的不确定性，梅赛德斯-奔驰必须调整传统出口模式，进一步加强区域化经营，在中国市场采取更多行动，同时增加对美国市场的投资。康林松指出，汽车产业始终处于持续变革之中。从奔驰创始人卡尔・本茨和戈特利布・戴姆勒发明汽车，到如今电动化、人工智能和自动驾驶技术的发展，行业正在经历百余年来规模最大的转型。尤其是数字技术和人工智能...",
+      "source": "IT之家",
+      "category": "tech",
+      "category_name": "重大科技",
+      "model_tag": null,
+      "pub_time": "Sat, 26 Dec 2026 22:51:42 GMT",
+      "id": 24,
+      "is_featured": false
+    },
+    {
+      "title": "微软确认 OneDrive 和 SharePoint 开发已引入 AI 智能体编程，此前公司部分项目已有超 20% 代码为自动生成",
+      "link": "https://www.ithome.com/1/047/993.htm",
+      "summary": "IT之家 12 月 27 日消息，微软应用与智能体业务执行副总裁 Jeff Teper 于 12 月 24 日在 X 平台发文，确认 OneDrive 和 SharePoint 团队正在借助 AI 智能体进行软件开发，以提升服务的安全性、可靠性和运行速度，同时为桌面端、网页端和移动端带来更好的使用体验。事实上，微软早已承认如今 Windows 系统开发工作已大量融入 AI，这与微软 CEO 萨提亚・纳德拉此前的表态相呼应。他在 2025 年 4 月参加 LlamaCon 活动时曾与 Meta CEO 马克・扎克伯格...",
+      "source": "IT之家",
+      "category": "tech",
+      "category_name": "重大科技",
+      "model_tag": null,
+      "pub_time": "Sat, 26 Dec 2026 22:44:39 GMT",
+      "id": 25,
+      "is_featured": false
+    },
+    {
       "title": "Epic 喜加一：原价 98 元《UNBEATABLE》游戏免费领取",
       "link": "https://www.ithome.com/1/047/992.htm",
       "summary": "IT之家 12 月 27 日消息，Epic 今日送出的游戏是《UNBEATABLE》，原价 98 元，一旦领取永久入库，限时 24 小时。下一款免费游戏将于 12 月 28 日公布。领取链接：《UNBEATABLE》IT之家附《UNBEATABLE》游戏简介：《UNBEATABLE》是一款充满日式动画气息的节奏冒险游戏。在这里，你将在舞台上大杀四方，同时真的把舞台砸个稀烂。在节奏玩法中，你只需要两个按键，一个管上，一个管下 – 超级好懂！而复杂的地方就在于真正做到。不要翻车喔。游戏的一半内容是四处游走，自顾自玩。另...",
@@ -511,7 +547,7 @@
       "category_name": "重大科技",
       "model_tag": null,
       "pub_time": "Sat, 26 Dec 2026 16:05:18 GMT",
-      "id": 23,
+      "id": 26,
       "is_featured": false
     },
     {
@@ -523,7 +559,7 @@
       "category_name": "重大科技",
       "model_tag": null,
       "pub_time": "Sat, 26 Dec 2026 15:58:13 GMT",
-      "id": 24,
+      "id": 27,
       "is_featured": false
     },
     {
@@ -535,7 +571,7 @@
       "category_name": "重大科技",
       "model_tag": null,
       "pub_time": "Sat, 26 Dec 2026 15:34:17 GMT",
-      "id": 25,
+      "id": 28,
       "is_featured": false
     },
     {
@@ -547,7 +583,7 @@
       "category_name": "重大科技",
       "model_tag": null,
       "pub_time": "Sat, 26 Dec 2026 15:04:11 GMT",
-      "id": 26,
+      "id": 29,
       "is_featured": false
     },
     {
@@ -559,7 +595,7 @@
       "category_name": "重大科技",
       "model_tag": null,
       "pub_time": "Sat, 26 Dec 2026 15:03:12 GMT",
-      "id": 27,
+      "id": 30,
       "is_featured": false
     },
     {
@@ -571,7 +607,7 @@
       "category_name": "重大科技",
       "model_tag": null,
       "pub_time": "Sat, 26 Dec 2026 14:55:49 GMT",
-      "id": 28,
+      "id": 31,
       "is_featured": false
     },
     {
@@ -583,7 +619,7 @@
       "category_name": "重大科技",
       "model_tag": null,
       "pub_time": "Sat, 26 Dec 2026 14:35:06 GMT",
-      "id": 29,
+      "id": 32,
       "is_featured": false
     },
     {
@@ -595,7 +631,7 @@
       "category_name": "重大科技",
       "model_tag": null,
       "pub_time": "Sat, 26 Dec 2026 14:31:36 GMT",
-      "id": 30,
+      "id": 33,
       "is_featured": false
     },
     {
@@ -607,42 +643,6 @@
       "category_name": "重大科技",
       "model_tag": null,
       "pub_time": "Sat, 26 Dec 2026 14:23:46 GMT",
-      "id": 31,
-      "is_featured": false
-    },
-    {
-      "title": "索尼 PS5 最新 14.42 固件发布约一周后遭破解，ElNino 越狱工具新增支持",
-      "link": "https://www.ithome.com/1/047/983.htm",
-      "summary": "IT之家 12 月 26 日消息，索尼 PS5 游戏主机最新系统固件 14.42 已被破解，浏览器越狱工具 ElNino 现已支持最新的 14.42 版本固件。值得注意的是，这次更新距离索尼发布 14.42 固件仅过去约一周，开发者还透露，DeepSeek AI 在此次越狱工具的部分开发过程中提供了帮助。ElNino 由 BreadJS、Ascend、GK1899 参与开发，利用 PS5 内置浏览器中的 WebKit 漏洞实现越狱。BreadJS 于 12 月 25 日宣布将 14.42 固件纳入支持范围，目前官方...",
-      "source": "IT之家",
-      "category": "tech",
-      "category_name": "重大科技",
-      "model_tag": null,
-      "pub_time": "Sat, 26 Dec 2026 14:23:07 GMT",
-      "id": 32,
-      "is_featured": false
-    },
-    {
-      "title": "韩国总统李在明发文力推全民 AI：不能把命脉交给他国民营企业",
-      "link": "https://www.ithome.com/1/047/982.htm",
-      "summary": "IT之家 12 月 26 日消息，韩国总统李在明 12 月 26 日在 X 平台发帖，就政府全民 AI 服务 ModuAI 表态，称 AI 已是日常生活的必需生存工具，国家命脉不能完全依赖他国民营企业。帖文附有一段 SBS 字幕新闻视频。李在明表示，外国 AI 虽暂时免费，但随时可能被随意封锁、转为付费、使用费无限制地大幅上调；即便最坏情况下仍能无限制使用的主权 AI 是必需的，希望公众理解并配合。帖文称，欠缺的只是便利层面的问题；但若根本没有自主 AI，除依附之外将无法生存。IT之家此前报道，ModuAI（韩语名...",
-      "source": "IT之家",
-      "category": "tech",
-      "category_name": "重大科技",
-      "model_tag": null,
-      "pub_time": "Sat, 26 Dec 2026 14:00:34 GMT",
-      "id": 33,
-      "is_featured": false
-    },
-    {
-      "title": "涨价与供应短缺：Steam Deck 2026 年销量预计仅 27 万台，同比下降约 76%",
-      "link": "https://www.ithome.com/1/047/981.htm",
-      "summary": "IT之家 12 月 26 日消息，据 Wccftech 今日报道，Valve 旗下掌机 Steam Deck 2026 年销量大幅下滑，全年预计仅售出约 27 万台，较上一年下降约 76%。Boiling Steam 最新统计数据显示，内存和存储成本上涨导致产品涨价，加上此前出现的供应短缺问题，共同影响了这款掌上游戏 PC 的销售表现。Boiling Steam 根据 Steam 平台每周销量排名进行估算，Valve 2025 年售出的 Steam Deck 约为 90 万至 140 万台，中位数约为 113 万台...",
-      "source": "IT之家",
-      "category": "tech",
-      "category_name": "重大科技",
-      "model_tag": null,
-      "pub_time": "Sat, 26 Dec 2026 13:54:31 GMT",
       "id": 34,
       "is_featured": false
     },
